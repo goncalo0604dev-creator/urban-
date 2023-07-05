@@ -12,7 +12,7 @@ class parkOBJ {
     }
   };
   //get all park
-  getAllPark = async () =>{
+  getAll = async () =>{
     try{
       const response:any = await api.get("park")
       if(response?.data?.success){
@@ -26,7 +26,7 @@ class parkOBJ {
     }
   }
   //get one park 
-  getPark = async (id:string)=>{
+  getOne = async (id:string)=>{
     try{
       const response:any = await api.get(`park/${id}`)
       if(response?.data?.success){
@@ -40,3 +40,4 @@ class parkOBJ {
     }
   }
 }
+
